@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tracker Lomba — Iyak</title>
+<title>Tracker Lomba IT — Iyak</title>
 <style>
   :root{
     --bg:#070d18; --bg2:#0a1424; --panel:#0f1c2f; --panel2:#0c1728;
@@ -111,7 +111,8 @@
   .card:hover{transform:translateY(-3px);border-color:rgba(96,165,250,.45);box-shadow:0 18px 40px rgba(2,8,20,.5)}
   .card .bar{position:absolute;left:0;top:0;right:0;height:4px;background:var(--blue);opacity:.9}
   .card.c-bisnis .bar{background:var(--gold)} .card.c-dana .bar{background:var(--teal)}
-  .card.c-it .bar{background:var(--blue)} .card.c-data .bar{background:var(--violet)}
+  .card.c-hack .bar{background:var(--blue)} .card.c-cp .bar{background:var(--violet)}
+  .card.c-data .bar{background:var(--teal)} .card.c-sec .bar{background:var(--red)}
   .card.c-uiux .bar{background:var(--pink)}
   .card-top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
   .org{font-size:11px;color:var(--muted);letter-spacing:.02em}
@@ -123,6 +124,7 @@
   .tag.blue{color:#9cc9ff;border-color:rgba(96,165,250,.35);background:rgba(96,165,250,.08)}
   .tag.violet{color:#c9b8ff;border-color:rgba(167,139,250,.35);background:rgba(167,139,250,.08)}
   .tag.pink{color:#ffa6d0;border-color:rgba(244,114,182,.35);background:rgba(244,114,182,.08)}
+  .tag.red{color:#ffb3c0;border-color:rgba(251,113,133,.35);background:rgba(251,113,133,.08)}
   .star{background:transparent;border:0;cursor:pointer;font-size:19px;line-height:1;opacity:.35;transition:opacity .15s, transform .15s;padding:2px}
   .star:hover{opacity:.8;transform:scale(1.1)}
   .star.on{opacity:1}
@@ -204,7 +206,7 @@
       <div class="mark">LT</div>
       <div>
         <h1>Tracker Lomba — Iyak</h1>
-        <p>Personal competition radar · EquipTrack · RoadSense · SchoolOS</p>
+        <p>Personal IT competition radar · hackathon · CP · data · security · UI/UX</p>
       </div>
     </div>
     <div class="top-right">
@@ -216,13 +218,13 @@
 <main class="wrap">
 
   <section class="hero">
-    <h2>Lomba mana yang harus<br>dikejar tahun depan?</h2>
-    <p class="lead">Tracker ini isinya kompetisi mahasiswa Indonesia yang relevan buat portfolio kamu — BMC/bisnis, pendanaan, hackathon, data, dan UI/UX. Tanggal yang belum diumumkan ditandai <b style="color:#ffd87a">estimasi</b> dari siklus tahunan; link selalu mengarah ke situs resmi.</p>
+    <h2>Lomba IT mana yang harus<br>dikejar tahun depan?</h2>
+    <p class="lead">Tracker ini isinya <b>semua kompetisi IT mahasiswa Indonesia</b> — hackathon &amp; software dev, competitive programming, data &amp; AI, cybersecurity, UI/UX, plus pendanaan &amp; BMC. Nggak cuma yang nyambung ke EquipTrack: pilih yang sesuai minat. Tanggal yang belum diumumkan ditandai <b style="color:#ffd87a">estimasi</b> dari siklus tahunan; link selalu ke situs resmi.</p>
     <div class="who">
       <span class="pill"><b>EquipTrack</b> · scan-first asset tracking</span>
       <span class="pill"><b>RoadSense</b> · pothole alerts</span>
       <span class="pill"><b>SchoolOS</b> · school dashboard</span>
-      <span class="pill">Frontend dev · 2 yrs</span>
+      <span class="pill">Hackathon · CP · Data · Security · UI/UX</span>
       <span class="pill">President University</span>
     </div>
   </section>
@@ -264,102 +266,717 @@
     </ul>
   </section>
 
-  <div class="foot">Tracker Lomba v1 · dibuat 18 Des 2026 buat Iyak 🔧</div>
+  <div class="foot">Tracker Lomba IT v2 · 18 lomba · dibuat 18 Des 2026 buat Iyak 🔧</div>
 </main>
 
 <script>
 const DATA = [
   {
-    id:"gsc", name:"Google Solution Challenge 2027", org:"Google · GDG on Campus", cats:["it"], fit:4,
-    why:"Kompetisi produk berdampak (SDGs). EquipTrack bisa diposisikan untuk responsible consumption / industri inklusif.",
-    window:"Pendaftaran ≈ Jan–Mar (estimasi)", next:"2027-01-20", cert:"est",
-    links:[{t:"Situs resmi", u:"https://developers.google.com/community/gdsc-solution-challenge"}],
-    note:"Tim biasanya 2–4 orang; butuh demo + video. Siapkan cerita dampak dari pilot 627 aset."
-  },
-  {
-    id:"hult", name:"Hult Prize 2027 · Campus Round", org:"Hult Prize Foundation", cats:["bisnis"], fit:4,
-    why:"Kompetisi social enterprise; cocok untuk mengangkat EquipTrack atau ide dampak sosial baru.",
+    id:"hult", name:"Hult Prize 2027 · Campus Round", org:"Hult Prize Foundation", cats:["bisnis"], fit:3,
+    why:"Social enterprise competition; bisa angkat EquipTrack versi dampak sosial atau ide baru.",
     window:"Siklus kampus ≈ Nov–Feb (estimasi)", next:"2027-01-10", cert:"est",
     links:[{t:"Situs resmi", u:"https://www.hultprize.org/"}],
-    note:"Cek apakah kampus punya campus director / on-campus program; format pitch + business plan."
+    note:"Cek apakah kampus punya on-campus program; format pitch + business plan."
   },
   {
-    id:"arkavidia", name:"Arkavidia · ITB", org:"Institut Teknologi Bandung", cats:["it","uiux"], fit:4,
-    why:"Hackathon & lomba IT; cocok untuk produk cepat + tim kecil.",
+    id:"gsc", name:"Google Solution Challenge 2027", org:"Google · GDG on Campus", cats:["hack","data"], fit:4,
+    why:"Kompetisi produk berdampak (SDGs) — cocok untuk EquipTrack, RoadSense, atau SchoolOS.",
+    window:"Pendaftaran ≈ Jan–Mar (estimasi)", next:"2027-01-20", cert:"est",
+    links:[{t:"Situs resmi", u:"https://developers.google.com/community/gdsc-solution-challenge"}],
+    note:"Tim biasanya 2–4 orang; butuh demo + video. Siapkan cerita dampak dari data nyata."
+  },
+  {
+    id:"arkavidia", name:"Arkavidia 2027 · ITB", org:"Institut Teknologi Bandung", cats:["hack","cp","data"], fit:4,
+    why:"Rangkaian lomba IT besar dari ITB: hackathon, competitive programming, data.",
     window:"Rangkaian ≈ Feb–Mar (estimasi)", next:"2027-02-01", cert:"est",
     links:[{t:"Situs", u:"https://arkavidia.id/"}],
     note:"Situs sempat error saat dicek — konfirmasi lewat IG @arkavidia."
   },
   {
-    id:"p2mw", name:"P2MW 2027", org:"Belmawa · Kemdiktisaintek", cats:["dana","bisnis"], fit:5,
-    why:"EquipTrack sudah punya pilot nyata (627 aset, 16 lokasi) — bahan proposal & rencana bisnis kuat; dapat pendanaan + pendampingan.",
+    id:"inc", name:"Indonesia National Contest (INC) 2027", org:"BINUS University", cats:["cp"], fit:3,
+    why:"Kompetisi competitive programming nasional — buat latihan algo & struktur data.",
+    window:"≈ Feb–Mar (estimasi)", next:"2027-02-10", cert:"est",
+    links:[{t:"Halaman INC", u:"https://binus.ac.id/inc"}],
+    note:"Format tim; siapkan latihan Codeforces/CP rutin."
+  },
+  {
+    id:"p2mw", name:"P2MW 2027", org:"Belmawa · Kemdiktisaintek", cats:["dana"], fit:5,
+    why:"EquipTrack sudah punya pilot nyata (627 aset, 16 lokasi) — bahan proposal + rencana bisnis kuat; dapat pendanaan + pendampingan.",
     window:"Pengajuan proposal ≈ Feb–Apr (estimasi)", next:"2027-02-15", cert:"est",
     links:[{t:"Portal P2MW", u:"https://p2mw.kemdiktisaintek.go.id/"},{t:"Simbelmawa", u:"https://simbelmawa.kemdiktisaintek.go.id/"}],
-    note:"Cek panduan & syarat di kampus (umumnya butuh tim + dosen pendamping)."
+    note:"Cek panduan & syarat di kampus (umumnya tim + dosen pendamping)."
+  },
+  {
+    id:"techno", name:"Technocorner 2027 · UGM", org:"Universitas Gadjah Mada", cats:["hack","cp"], fit:3,
+    why:"Lomba IT tahunan UGM: hackathon & competitive programming — latihan tim + portfolio.",
+    window:"≈ Feb–Mar (estimasi)", next:"2027-02-20", cert:"est",
+    links:[{t:"Situs", u:"https://technocorner.id/"}],
+    note:"Cek kategori & timeline di situs/IG resmi."
   },
   {
     id:"pkm", name:"PKM 2027 (PKM-K / PKM-PI)", org:"Belmawa · Kemdiktisaintek", cats:["dana"], fit:4,
-    why:"PKM-K cocok untuk EquipTrack; PKM-PI untuk riset penerapan scan/QR di operasional aset.",
+    why:"PKM-K untuk EquipTrack; PKM-PI untuk riset penerapan scan/QR di operasional aset.",
     window:"Proposal ≈ Mar–Apr (estimasi)", next:"2027-03-01", cert:"est",
     links:[{t:"Halaman PKM", u:"https://simbelmawa.kemdiktisaintek.go.id/pkm"}],
     note:"Siapkan proposal + RAB; biasanya lewat SIMBELMAWA kampus."
   },
   {
-    id:"wmm", name:"Wirausaha Muda Mandiri 2027", org:"Bank Mandiri", cats:["bisnis"], fit:5,
-    why:"Program wirausaha mahasiswa nasional; cerita traksi EquipTrack + dampak ke SME cocok banget.",
+    id:"wmm", name:"Wirausaha Muda Mandiri 2027", org:"Bank Mandiri", cats:["bisnis"], fit:4,
+    why:"Program wirausaha mahasiswa; cerita traksi EquipTrack + dampak ke SME cocok.",
     window:"Pendaftaran ≈ Mar–Jun (estimasi)", next:"2027-03-15", cert:"est",
     links:[{t:"Situs", u:"https://wirausahamudamandiri.id/"}],
-    note:"Biasanya bertahap (seleksi proposal → wawancara → final)."
+    note:"Biasanya bertahap (proposal → wawancara → final)."
   },
   {
-    id:"gemastik", name:"GEMASTIK 20 · 2027", org:"Pusat Prestasi Nasional · Kemdiktisaintek", cats:["it","uiux","data"], fit:5,
-    why:"Divisi Pengembangan Aplikasi pas untuk EquipTrack; Desain UI/UX cocok dengan skill frontend kamu; Data Mining untuk sisi data.",
+    id:"gemastik", name:"GEMASTIK 20 · 2027", org:"Pusat Prestasi Nasional · Kemdiktisaintek", cats:["hack","cp","data","sec","uiux"], fit:5,
+    why:"Lomba IT paling lengkap: Pengembangan Aplikasi, Pemrograman (CP), Data Mining, Keamanan Siber, Desain UI/UX, Jaringan & Sistem Tertanam.",
     window:"Pendaftaran ≈ Mei–Jul · final ≈ Okt–Nov (estimasi)", next:"2027-05-15", cert:"est",
     links:[{t:"Situs resmi", u:"https://gemastik.kemdiktisaintek.go.id/"}],
-    note:"Edisi 2026 = GEMASTIK 19. Cek divisi & kuota kampus; tim diusulkan lewat perguruan tinggi."
+    note:"Edisi 2026 = GEMASTIK 19. Cek divisi & kuota kampus; tim diusulkan lewat kampus."
   },
   {
-    id:"compfest", name:"COMPFEST 19 · 2027", org:"Universitas Indonesia", cats:["it"], fit:5,
-    why:"Competition & hackathon software; bisa bawa EquipTrack / RoadSense. COMPFEST 18 (2026) tercatat 8–9 Sep.",
+    id:"compfest", name:"COMPFEST 19 · 2027", org:"Universitas Indonesia", cats:["hack","cp","data","uiux"], fit:5,
+    why:"Rangkaian besar UI: software dev, competitive programming, data, UX, hackathon. COMPFEST 18 (2026) 8–9 Sep.",
     window:"Rangkaian ≈ Mei–Sep (estimasi)", next:"2027-05-20", cert:"est",
     links:[{t:"Situs resmi", u:"https://compfest.id/"}],
-    note:"Pantau IG @compfest; biasanya ada software dev, UX, data, dan hackathon."
+    note:"Pantau IG @compfest; banyak kategori — pilih yang paling cocok."
   },
   {
     id:"satria", name:"Satria Data 2027", org:"Pusat Prestasi Nasional · Kemdiktisaintek", cats:["data"], fit:3,
-    why:"Kompetisi data/statistika; bagus kalau mau garap sisi data/AI EquipTrack.",
+    why:"Kompetisi statistika & data science — bagus kalau mau serius di data/AI.",
     window:"≈ Jun–Okt (estimasi)", next:"2027-06-15", cert:"est",
     links:[{t:"Situs", u:"https://satriadata.kemdiktisaintek.go.id/"}],
     note:"Situs sedang 502 saat dicek — cek ulang / IG resmi BPTI."
   },
   {
-    id:"garudahacks", name:"Garuda Hacks 2027", org:"Garuda Hacks (komunitas)", cats:["it"], fit:4,
+    id:"findit", name:"FIND IT! 2027 · UMN", org:" Universitas Multimedia Nusantara", cats:["hack","uiux","data"], fit:4,
+    why:"Event IT tahunan UMN (Future Innovation and Discovery in IT) — hackathon, UI/UX, dan kategori teknologi lain.",
+    window:"≈ Agu–Okt (estimasi)", next:"2027-08-01", cert:"est",
+    links:[{t:"Situs", u:"https://www.find-it.id/"}],
+    note:"Situs menampilkan edisi 2026; tunggu pengumuman 2027."
+  },
+  {
+    id:"garudahacks", name:"Garuda Hacks 2027", org:"Garuda Hacks (komunitas)", cats:["hack"], fit:4,
     why:"Hackathon internasional di Indonesia — bagus untuk portfolio & jaringan.",
     window:"≈ Agustus (estimasi)", next:"2027-08-10", cert:"est",
     links:[{t:"Situs", u:"https://garudahacks.com/"}],
     note:"Biasanya 36–48 jam, tim 3–4 orang; siapkan pitch + demo."
   },
   {
-    id:"imagine", name:"Imagine Cup 2027", org:"Microsoft", cats:["it","data"], fit:3,
+    id:"cyberjawara", name:"Cyber Jawara 2027", org:"CSIRT.id · IDNSA", cats:["sec"], fit:3,
+    why:"CTF keamanan siber nasional — jalur kalau kamu mau masuk security/CTF.",
+    window:"≈ Sep–Nov (estimasi)", next:"2027-09-15", cert:"est",
+    links:[{t:"Situs", u:"https://cyberjawara.id/"}],
+    note:"Situs masih menampilkan edisi 2025 saat dicek; cek IG untuk 2027."
+  },
+  {
+    id:"imagine", name:"Imagine Cup 2027", org:"Microsoft", cats:["hack","data"], fit:3,
     why:"Kompetisi startup teknologi global; butuh tim + kedalaman teknologi (AI/cloud).",
     window:"Siklus ≈ Okt–Jan (estimasi)", next:"2027-10-01", cert:"est",
     links:[{t:"Situs resmi", u:"https://imaginecup.microsoft.com/"}],
     note:"Fokus AI innovation; butuh proposal + video + tim."
   },
   {
-    id:"ief", name:"IEF 2027 · Pusbisnas", org:"Pusat Bisnis Nasional", cats:["bisnis"], fit:5,
+    id:"itfest", name:"IT Fest 2027 · UB", org:"Universitas Brawijaya", cats:["hack","uiux","data"], fit:4,
+    why:"Event IT tahunan UB: lomba software/hackathon, UI/UX, dan data.",
+    window:"≈ Okt–Nov (estimasi)", next:"2027-10-15", cert:"est",
+    links:[{t:"Situs", u:"https://itfest.ub.ac.id/"}],
+    note:"Situs memakai proteksi Cloudflare saat dicek — buka lewat browser."
+  },
+  {
+    id:"ief", name:"IEF 2027 · Pusbisnas", org:"Pusat Bisnis Nasional", cats:["bisnis"], fit:4,
     why:"Kamu sudah submit IEF 2026 (18 Des 2026). Tahun depan tinggal siapkan versi ber-update + traksi baru.",
     window:"≈ Nov–Des (estimasi)", next:"2027-11-01", cert:"est",
     links:[{t:"Instagram @pusbisnas", u:"https://www.instagram.com/pusbisnas/"}],
-    note:"✓ IEF 2026 sudah dikumpulkan. Simpan feedback/juri; follow event lain Pusbisnas sepanjang tahun."
+    note:"✓ IEF 2026 sudah dikumpulkan. Follow event Pusbisnas lainnya."
+  },
+  {
+    id:"icpc", name:"ICPC Asia Jakarta Regional 2027", org:"ICPC Foundation · tuan rumah lokal", cats:["cp"], fit:3,
+    why:"Kompetisi competitive programming paling bergengsi untuk mahasiswa; tim 3 orang + dosen pembimbing.",
+    window:"≈ Nov–Des (estimasi)", next:"2027-11-10", cert:"est",
+    links:[{t:"ICPC", u:"https://icpc.global/"}],
+    note:"Butuh kualifikasi/registrasi lewat kampus; latihan algorithm rutin."
   }
 ];
 
 const CATS = {
-  all:{label:"Semua"}, bisnis:{label:"Bisnis & BMC"}, dana:{label:"Pendanaan & Program"},
-  it:{label:"IT & Hackathon"}, data:{label:"Data & AI"}, uiux:{label:"UI/UX"}
+  all:{label:"Semua"}, hack:{label:"Hackathon & Software"}, cp:{label:"Competitive Programming"},
+  data:{label:"Data & AI"}, sec:{label:"Cybersecurity"}, uiux:{label:"UI/UX"},
+  dana:{label:"Pendanaan"}, bisnis:{label:"Bisnis & BMC"}
 };
-const TAGCLS = {bisnis:"gold", dana:"teal", it:"blue", data:"violet", uiux:"pink"};
+const TAGCLS = {hack:"blue", cp:"violet", data:"teal", sec:"red", uiux:"pink", dana:"teal", bisnis:"gold"};
+const LSKEY = "lombaTracker.v1";
+let state = load();
+let filter = "all", query = "", sortBy = "next";
+
+function load(){
+  try{ return JSON.parse(localStorage.getItem(LSKEY) || "{}"); }catch(e){ return {}; }
+}
+function save(){
+  localStorage.setItem(LSKEY, JSON.stringify(state));
+  renderStats();
+}
+function daysTo(iso){
+  const now = new Date(); now.setHours(0,0,0,0);
+  const d = new Date(iso+"T00:00:00");
+  return Math.round((d - now) / 86400000);
+}
+function countdown(iso){
+  const d = daysTo(iso);
+  if(d < 0) return {txt:"sudah lewat / cek ulang", cls:""};
+  if(d === 0) return {txt:"hari ini!", cls:"now"};
+  if(d <= 21) return {txt:d+" hari lagi", cls:"near"};
+  if(d <= 60) return {txt:d+" hari lagi", cls:"soon"};
+  return {txt:d+" hari lagi", cls:""};
+}
+function fmtDate(iso){
+  const d = new Date(iso+"T00:00:00");
+  return d.toLocaleDateString("id-ID",{day:"numeric",month:"short",year:"numeric"});
+}
+function monthLabel(iso){
+  const d = new Date(iso+"T00:00:00");
+  return d.toLocaleDateString("id-ID",{month:"short",year:"numeric"});
+}
+function statusOf(id){ return state.status?.[id] || "belum"; }
+function favOf(id){ return !!(state.favs && state.favs.includes(id)); }
+
+function renderChips(){
+  const el = document.getElementById("chips");
+  el.innerHTML = Object.entries(CATS).map(([k,v]) =>
+    `<button class="chip ${filter===k?'on':''}" data-cat="${k}">${v.label}</button>`).join("");
+  el.querySelectorAll(".chip").forEach(b => b.onclick = () => { filter = b.dataset.cat; renderChips(); renderGrid(); });
+}
+
+function visible(){
+  let arr = DATA.filter(x => {
+    if(filter !== "all" && !x.cats.includes(filter)) return false;
+    if(query){
+      const hay = (x.name+" "+x.org+" "+x.why+" "+x.window+" "+x.note+" "+x.cats.join(" ")).toLowerCase();
+      if(!hay.includes(query.toLowerCase())) return false;
+    }
+    return true;
+  });
+  arr.sort((a,b) => {
+    if(sortBy === "fit") return b.fit - a.fit || a.next.localeCompare(b.next);
+    if(sortBy === "name") return a.name.localeCompare(b.name);
+    return a.next.localeCompare(b.next);
+  });
+  return arr;
+}
+
+function renderGrid(){
+  const grid = document.getElementById("grid");
+  const arr = visible();
+  document.getElementById("empty").style.display = arr.length ? "none" : "block";
+  grid.innerHTML = arr.map(x => {
+    const c = countdown(x.next);
+    const cat = x.cats[0];
+    const tags = x.cats.map(k => `<span class="tag ${TAGCLS[k]}">${CATS[k].label}</span>`).join("");
+    const links = x.links.map(l => `<a class="btn" href="${l.u}" target="_blank" rel="noopener">${l.t} ↗</a>`).join("");
+    const gcal = gcalLink(x);
+    const dots = Array.from({length:5}, (_,i)=>`<i class="${i < x.fit ? 'on':''}"></i>`).join("");
+    const st = statusOf(x.id);
+    return `
+    <article class="card c-${cat}" data-id="${x.id}">
+      <div class="bar"></div>
+      <div class="card-top">
+        <div>
+          <div class="org">${x.org}</div>
+          <h3>${x.name}</h3>
+        </div>
+        <button class="star ${favOf(x.id)?'on':''}" title="Favorit" data-star="${x.id}">★</button>
+      </div>
+      <div class="tags">${tags}
+        <span class="tag ${x.cert==='resmi'?'teal':'gold'}">${x.cert==='resmi'?'jadwal resmi':'estimasi'}</span>
+      </div>
+      <p class="why">${x.why}</p>
+      <div class="meta">
+        <div class="row"><span class="lab">Window</span><span class="window">${x.window}</span></div>
+        <div class="row"><span class="lab">Acuan</span><span class="window">${fmtDate(x.next)} <span class="count ${c.cls}">${c.txt}</span></span></div>
+        <div class="row"><span class="lab">Cocok</span><span class="fit">${dots}<span style="margin-left:6px;color:#9fb7cf;font-size:12px">${x.fit}/5</span></span></div>
+      </div>
+      <div class="card-actions">
+        ${links}
+        <a class="btn primary" href="${gcal}" target="_blank" rel="noopener">+ Google Calendar</a>
+      </div>
+      <div class="statusbox">
+        <span>Status kamu:</span>
+        <select data-status="${x.id}">
+          ${["belum","minat","siapkan","sudah daftar","selesai"].map(s =>
+            `<option value="${s}" ${st===s?'selected':''}>${s}</option>`).join("")}
+        </select>
+      </div>
+      <div class="note"><b>Catatan:</b> ${x.note}</div>
+    </article>`;
+  }).join("");
+
+  grid.querySelectorAll("[data-star]").forEach(b => b.onclick = () => {
+    const id = b.dataset.star;
+    state.favs = state.favs || [];
+    if(state.favs.includes(id)) state.favs = state.favs.filter(v => v !== id);
+    else state.favs.push(id);
+    save(); renderGrid();
+  });
+  grid.querySelectorAll("select[data-status]").forEach(sel => sel.onchange = () => {
+    state.status = state.status || {};
+    state.status[sel.dataset.status] = sel.value;
+    save();
+  });
+}
+
+function gcalLink(x){
+  const s = x.next.replaceAll("-","");
+  const d = new Date(x.next+"T00:00:00"); d.setDate(d.getDate()+1);
+  const e = d.toISOString().slice(0,10).replaceAll("-","");
+  const text = encodeURIComponent("Cek lomba: " + x.name);
+  const details = encodeURIComponent(x.window + " — " + x.org + "\n" + x.why + "\n(Cek situs resmi untuk tanggal final)");
+  return `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${text}&dates=${s}/${e}&details=${details}`;
+}
+
+function renderStats(){
+  const total = DATA.length;
+  const soon = DATA.filter(x => daysTo(x.next) >= 0 && daysTo(x.next) <= 60).length;
+  const favs = (state.favs || []).length;
+  const active = Object.values(state.status || {}).filter(v => v === "minat" || v === "siapkan" || v === "sudah daftar").length;
+  const next = DATA.filter(x=>daysTo(x.next) >= 0).sort((a,b)=>a.next.localeCompare(b.next))[0];
+  document.getElementById("stats").innerHTML = `
+    <div class="stat teal"><div class="k">Lomba terpantau</div><div class="v">${total}</div><div class="s">BMC · hackathon · data · UI/UX</div></div>
+    <div class="stat gold"><div class="k">Buka ≤ 60 hari</div><div class="v">${soon}</div><div class="s">prioritaskan yang dekat</div></div>
+    <div class="stat blue"><div class="k">Favorit kamu</div><div class="v">${favs}</div><div class="s">klik ★ di kartu</div></div>
+    <div class="stat violet"><div class="k">Sedang kamu kejar</div><div class="v">${active}</div><div class="s">${next ? "terdekat: " + next.name.split(" ").slice(0,3).join(" ") + " · " + daysTo(next.next) + " hari" : ""}</div></div>`;
+}
+
+function renderTimeline(){
+  const arr = [...DATA].sort((a,b)=>a.next.localeCompare(b.next));
+  document.getElementById("timeline").innerHTML = arr.map(x => `
+    <div class="titem">
+      <div class="when">${monthLabel(x.next)}</div>
+      <div class="what"><b>${x.name}</b><span>${x.org} · ${x.window}</span></div>
+      <span class="tag ${TAGCLS[x.cats[0]]}">${CATS[x.cats[0]].label}</span>
+    </div>`).join("");
+}
+
+document.getElementById("q").addEventListener("input", e => { query = e.target.value; renderGrid(); });
+document.getElementById("sort").addEventListener("change", e => { sortBy = e.target.value; renderGrid(); });
+
+renderChips(); renderStats(); renderGrid(); renderTimeline();
+</script>
+</body>
+</html><section class="sources">
+    <h3>Catatan data &amp; sumber</h3>
+    <ul>
+      <li><b>Terverifikasi ada (dicek 18–19 Des 2026):</b> <code>gemastik.kemdiktisaintek.go.id</code> (GEMASTIK 19), <code>compfest.id</code> (COMPFEST 18), <code>simbelmawa.kemdiktisaintek.go.id</code>, <code>p2mw.kemdiktisaintek.go.id</code>, <code>wirausahamudamandiri.id</code>, <code>hultprize.org</code>, <code>imaginecup.microsoft.com</code>, <code>developers.google.com/community/gdsc-solution-challenge</code>, <code>garudahacks.com</code>, <code>find-it.id</code> (FindIT! 2026), <code>binus.ac.id/inc</code>, <code>cyberjawara.id</code> (2025), <code>technocorner.id</code>, <code>itfest.ub.ac.id</code>, <code>icpc.global</code>, <code>instagram.com/pusbisnas</code>.</li>
+      <li><b>Link yang perlu konfirmasi:</b> Arkavidia (SSL error saat dicek), Satria Data (502), IT Fest (Cloudflare).</li>
+      <li><b>Tanggal:</b> IEF 2026 deadline 18 Des 2026 (guidebook). COMPFEST 18 tercatat 8–9 Sep 2026. GEMASTIK 19 (2026). Untuk 2027, tanggal ditandai <b>estimasi siklus tahunan</b> — selalu konfirmasi di situs/IG resmi.</li>
+      <li><b>Data pribadi:</b> status, favorit &amp; catatan disimpan lokal di browser (localStorage), tidak dikirim ke mana-mana.</li>
+    </ul>
+  </section> html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tracker Lomba IT — Iyak</title>
+<style>
+  :root{
+    --bg:#070d18; --bg2:#0a1424; --panel:#0f1c2f; --panel2:#0c1728;
+    --line:#1d3554; --line2:#26466b;
+    --text:#e8f0fa; --muted:#8ea6c0; --dim:#5f7894;
+    --teal:#2dd4bf; --gold:#fbbf24; --blue:#60a5fa; --violet:#a78bfa; --pink:#f472b6; --red:#fb7185;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:
+      radial-gradient(1100px 600px at 85% -10%, rgba(45,212,191,.16), transparent 60%),
+      radial-gradient(900px 500px at -10% 10%, rgba(96,165,250,.14), transparent 60%),
+      radial-gradient(700px 500px at 50% 110%, rgba(167,139,250,.10), transparent 60%),
+      var(--bg);
+    color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    font-size:15px; line-height:1.5; min-height:100vh;
+  }
+  a{color:inherit}
+  .wrap{max-width:1220px;margin:0 auto;padding:0 20px}
+
+  /* header */
+  header.top{
+    position:sticky; top:0; z-index:20;
+    backdrop-filter: blur(12px);
+    background:rgba(7,13,24,.72);
+    border-bottom:1px solid rgba(45,212,191,.15);
+  }
+  .top-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+  .brand{display:flex;align-items:center;gap:12px}
+  .mark{
+    width:42px;height:42px;border-radius:12px;flex:0 0 auto;
+    background:linear-gradient(135deg,#0f615f,#0d2233);
+    display:flex;align-items:center;justify-content:center;
+    font-weight:900;font-size:16px;letter-spacing:.5px;color:#ffd87a;
+    border:1px solid rgba(240,180,41,.5);
+    box-shadow:0 6px 20px rgba(45,212,191,.2);
+  }
+  .brand h1{font-size:18px;margin:0;letter-spacing:-.01em}
+  .brand p{margin:1px 0 0;font-size:12px;color:var(--muted)}
+  .top-right{display:flex;align-items:center;gap:10px;font-size:12px;color:var(--muted);text-align:right}
+  .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 4px rgba(45,212,191,.15);margin-right:6px}
+
+  /* hero */
+  .hero{padding:34px 0 10px}
+  .hero h2{
+    font-size:34px;line-height:1.12;margin:0 0 10px;letter-spacing:-.02em;font-weight:800;
+    background:linear-gradient(100deg,#fff 10%,#9fe7df 48%,#ffd87a 95%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .hero p.lead{margin:0;color:var(--muted);max-width:780px;font-size:15px}
+  .hero .who{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+  .pill{
+    display:inline-flex;align-items:center;gap:6px;
+    border:1px solid var(--line2);border-radius:999px;padding:5px 11px;
+    font-size:12px;color:#cfe2f3;background:rgba(15,28,47,.6)
+  }
+  .pill b{color:var(--teal)}
+
+  /* stats */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:22px 0 8px}
+  .stat{
+    background:linear-gradient(160deg, rgba(15,28,47,.95), rgba(12,23,40,.95));
+    border:1px solid var(--line); border-radius:16px; padding:14px 16px;
+  }
+  .stat .k{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);font-weight:700}
+  .stat .v{font-size:26px;font-weight:800;margin-top:4px;letter-spacing:-.02em}
+  .stat .s{font-size:12px;color:var(--muted)}
+  .stat.teal .v{color:var(--teal)} .stat.gold .v{color:var(--gold)}
+  .stat.blue .v{color:var(--blue)} .stat.violet .v{color:var(--violet)}
+
+  /* controls */
+  .controls{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:20px 0 14px}
+  .search{
+    flex:1 1 260px;display:flex;align-items:center;gap:8px;
+    background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:10px 12px
+  }
+  .search input{
+    background:transparent;border:0;outline:0;color:var(--text);width:100%;font-size:14px
+  }
+  .search svg{opacity:.6;flex:0 0 auto}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{
+    border:1px solid var(--line2);background:rgba(15,28,47,.7);color:#c7dbef;
+    border-radius:999px;padding:8px 13px;font-size:12.5px;font-weight:600;cursor:pointer;
+    transition:all .15s ease; user-select:none;
+  }
+  .chip:hover{border-color:#3d6a9a;transform:translateY(-1px)}
+  .chip.on{background:linear-gradient(135deg, rgba(45,212,191,.22), rgba(96,165,250,.18));border-color:var(--teal);color:#fff}
+  .sortbox{margin-left:auto;display:flex;align-items:center;gap:6px;font-size:12px;color:var(--dim)}
+  select{
+    background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:10px;
+    padding:9px 10px;font-size:12.5px;outline:none
+  }
+
+  /* grid */
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:10px 0 6px}
+  .card{
+    position:relative; display:flex;flex-direction:column;
+    background:linear-gradient(170deg, rgba(17,31,51,.97), rgba(10,20,36,.97));
+    border:1px solid var(--line); border-radius:18px; padding:18px 18px 16px;
+    overflow:hidden; transition:transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+  }
+  .card:hover{transform:translateY(-3px);border-color:rgba(96,165,250,.45);box-shadow:0 18px 40px rgba(2,8,20,.5)}
+  .card .bar{position:absolute;left:0;top:0;right:0;height:4px;background:var(--blue);opacity:.9}
+  .card.c-bisnis .bar{background:var(--gold)} .card.c-dana .bar{background:var(--teal)}
+  .card.c-hack .bar{background:var(--blue)} .card.c-cp .bar{background:var(--violet)}
+  .card.c-data .bar{background:var(--teal)} .card.c-sec .bar{background:var(--red)}
+  .card.c-uiux .bar{background:var(--pink)}
+  .card-top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+  .org{font-size:11px;color:var(--muted);letter-spacing:.02em}
+  .card h3{margin:5px 0 2px;font-size:18px;letter-spacing:-.01em;line-height:1.2}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin:9px 0 8px}
+  .tag{font-size:10.5px;font-weight:700;letter-spacing:.02em;padding:3px 8px;border-radius:999px;border:1px solid var(--line2);color:#bcd5ea}
+  .tag.teal{color:#7fe9db;border-color:rgba(45,212,191,.35);background:rgba(45,212,191,.08)}
+  .tag.gold{color:#ffd87a;border-color:rgba(251,191,36,.35);background:rgba(251,191,36,.08)}
+  .tag.blue{color:#9cc9ff;border-color:rgba(96,165,250,.35);background:rgba(96,165,250,.08)}
+  .tag.violet{color:#c9b8ff;border-color:rgba(167,139,250,.35);background:rgba(167,139,250,.08)}
+  .tag.pink{color:#ffa6d0;border-color:rgba(244,114,182,.35);background:rgba(244,114,182,.08)}
+  .tag.red{color:#ffb3c0;border-color:rgba(251,113,133,.35);background:rgba(251,113,133,.08)}
+  .star{background:transparent;border:0;cursor:pointer;font-size:19px;line-height:1;opacity:.35;transition:opacity .15s, transform .15s;padding:2px}
+  .star:hover{opacity:.8;transform:scale(1.1)}
+  .star.on{opacity:1}
+  .why{margin:2px 0 10px;font-size:13px;color:#c5d8ea}
+  .meta{display:grid;gap:6px;margin:4px 0 10px;font-size:12.5px}
+  .meta .row{display:flex;gap:8px;align-items:flex-start;color:#b9cee3}
+  .meta .lab{color:var(--dim);flex:0 0 78px;font-weight:700;font-size:11px;letter-spacing:.04em;text-transform:uppercase;padding-top:1px}
+  .window{color:#d7e6f4}
+  .fit{display:inline-flex;gap:3px;align-items:center}
+  .fit i{display:inline-block;width:7px;height:7px;border-radius:50%;background:#243d5a}
+  .fit i.on{background:var(--teal);box-shadow:0 0 8px rgba(45,212,191,.7)}
+  .count{
+    display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;
+    padding:3px 9px;border-radius:999px;border:1px solid rgba(96,165,250,.35);color:#9cc9ff;background:rgba(96,165,250,.08)
+  }
+  .count.soon{color:#ffd87a;border-color:rgba(251,191,36,.4);background:rgba(251,191,36,.09)}
+  .count.near{color:#ffb3c0;border-color:rgba(251,113,133,.4);background:rgba(251,113,133,.1)}
+  .count.now{color:#0a1424;background:var(--teal);border-color:var(--teal)}
+  .card-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:10px}
+  .btn{
+    display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;
+    border:1px solid var(--line2);border-radius:10px;padding:8px 11px;background:rgba(10,20,36,.6);
+    color:#d5e5f4;text-decoration:none;cursor:pointer;transition:all .15s ease
+  }
+  .btn:hover{border-color:#4c7fb5;background:rgba(96,165,250,.1);transform:translateY(-1px)}
+  .btn.primary{border-color:rgba(45,212,191,.55);color:#9ff2e6;background:rgba(45,212,191,.1)}
+  .statusbox{display:flex;align-items:center;gap:8px;margin:10px 0 0;font-size:12px;color:var(--dim)}
+  .statusbox select{padding:6px 8px;font-size:12px;border-radius:8px}
+  .note{
+    margin-top:10px;border-top:1px dashed rgba(59,94,133,.5);padding-top:9px;
+    font-size:12px;color:#9fb7cf
+  }
+  .note b{color:#d7e8f7}
+  .empty{display:none;text-align:center;color:var(--muted);padding:40px 0}
+
+  /* timeline */
+  .section{margin:44px 0 6px}
+  .section h2{font-size:24px;letter-spacing:-.01em;margin:0 0 4px}
+  .section p.sub{margin:0 0 16px;color:var(--muted);font-size:13.5px}
+  .timeline{display:grid;gap:10px}
+  .titem{
+    display:grid;grid-template-columns:110px 1fr auto;gap:14px;align-items:center;
+    background:rgba(12,23,40,.78);border:1px solid var(--line);border-radius:14px;padding:12px 15px
+  }
+  .titem .when{font-weight:800;color:var(--teal);font-size:13px}
+  .titem .what b{display:block;font-size:14.5px}
+  .titem .what span{font-size:12px;color:var(--muted)}
+  .titem .tag{margin:0}
+
+  /* sources */
+  .sources{
+    margin:34px 0 40px;background:rgba(12,23,40,.7);border:1px solid var(--line);border-radius:18px;padding:18px 20px;
+    font-size:12.5px;color:#a9c0d5
+  }
+  .sources h3{margin:0 0 8px;font-size:15px;color:var(--text)}
+  .sources ul{margin:0;padding-left:18px}
+  .sources li{margin:3px 0}
+  .sources code{background:rgba(96,165,250,.12);padding:1px 5px;border-radius:5px;color:#bcd9ff}
+  .foot{color:var(--dim);font-size:12px;padding:0 0 40px;text-align:center}
+
+  @media (max-width:1020px){ .grid{grid-template-columns:repeat(2,1fr)} .stats{grid-template-columns:repeat(2,1fr)} }
+  @media (max-width:680px){
+    .grid{grid-template-columns:1fr} .hero h2{font-size:26px}
+    .titem{grid-template-columns:88px 1fr} .titem .tag{display:none}
+    .sortbox{margin-left:0}
+  }
+  @media print{
+    body{background:#fff;color:#111}
+    header.top{position:static;background:#fff;border-bottom:1px solid #ccc}
+    .card,.stat,.titem,.sources{background:#fff;border-color:#bbb;color:#111}
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-in">
+    <div class="brand">
+      <div class="mark">LT</div>
+      <div>
+        <h1>Tracker Lomba — Iyak</h1>
+        <p>Personal IT competition radar · hackathon · CP · data · security · UI/UX</p>
+      </div>
+    </div>
+    <div class="top-right">
+      <div><span class="dot"></span>Data dicek 18 Des 2026</div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="hero">
+    <h2>Lomba IT mana yang harus<br>dikejar tahun depan?</h2>
+    <p class="lead">Tracker ini isinya <b>semua kompetisi IT mahasiswa Indonesia</b> — hackathon &amp; software dev, competitive programming, data &amp; AI, cybersecurity, UI/UX, plus pendanaan &amp; BMC. Nggak cuma yang nyambung ke EquipTrack: pilih yang sesuai minat. Tanggal yang belum diumumkan ditandai <b style="color:#ffd87a">estimasi</b> dari siklus tahunan; link selalu ke situs resmi.</p>
+    <div class="who">
+      <span class="pill"><b>EquipTrack</b> · scan-first asset tracking</span>
+      <span class="pill"><b>RoadSense</b> · pothole alerts</span>
+      <span class="pill"><b>SchoolOS</b> · school dashboard</span>
+      <span class="pill">Hackathon · CP · Data · Security · UI/UX</span>
+      <span class="pill">President University</span>
+    </div>
+  </section>
+
+  <section class="stats" id="stats"></section>
+
+  <section class="controls">
+    <label class="search">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Cari lomba, penyelenggara, kata kunci… (mis. hackathon, dana, UI/UX)" autocomplete="off">
+    </label>
+    <div class="chips" id="chips"></div>
+    <div class="sortbox">
+      <span>Urut:</span>
+      <select id="sort">
+        <option value="next">Terdekat</option>
+        <option value="fit">Kecocokan</option>
+        <option value="name">Nama A–Z</option>
+      </select>
+    </div>
+  </section>
+
+  <section class="grid" id="grid"></section>
+  <div class="empty" id="empty">Tidak ada lomba yang cocok dengan filter — coba kata kunci lain.</div>
+
+  <section class="section">
+    <h2>Timeline 2027</h2>
+    <p class="sub">Urutan perkiraan waktu buka / milestone. Tanggal dengan tanda <span class="tag gold">estimasi</span> berarti belum diumumkan resmi — cek link saat mendekat.</p>
+    <div class="timeline" id="timeline"></div>
+  </section>
+
+  <section class="sources">
+    <h3>Catatan data &amp; sumber</h3>
+    <ul>
+      <li><b>Terverifikasi ada (dicek 18 Des 2026):</b> <code>gemastik.kemdiktisaintek.go.id</code> (GEMASTIK 19), <code>compfest.id</code> (COMPFEST 18), <code>simbelmawa.kemdiktisaintek.go.id</code> (portal PKM &amp; program Belmawa), <code>wirausahamudamandiri.id</code>, <code>hultprize.org</code>, <code>imaginecup.microsoft.com</code>, <code>developers.google.com/community/gdsc-solution-challenge</code>, <code>garudahacks.com</code>, <code>instagram.com/pusbisnas</code>.</li>
+      <li><b>Link resmi dari Simbelmawa:</b> <code>p2mw.kemdiktisaintek.go.id</code> (P2MW). <b>Sedang gangguan saat dicek:</b> <code>satriadata.kemdiktisaintek.go.id</code> (502) — cek ulang nanti.</li>
+      <li><b>Tanggal:</b> IEF 2026 deadline 18 Des 2026 (guidebook). COMPFEST 18 tercatat 8–9 Sep 2026. GEMASTIK 19 berjalan di 2026. Untuk 2027, tanggal ditandai <b>estimasi siklus tahunan</b> — selalu konfirmasi di situs/IG resmi.</li>
+      <li><b>Data pribadi:</b> status, favorit &amp; catatan disimpan lokal di browser ini (localStorage), tidak dikirim ke mana-mana.</li>
+    </ul>
+  </section>
+
+  <div class="foot">Tracker Lomba IT v2 · 18 lomba · dibuat 18 Des 2026 buat Iyak 🔧</div>
+</main>
+
+<script>
+const DATA = [
+  {
+    id:"hult", name:"Hult Prize 2027 · Campus Round", org:"Hult Prize Foundation", cats:["bisnis"], fit:3,
+    why:"Social enterprise competition; bisa angkat EquipTrack versi dampak sosial atau ide baru.",
+    window:"Siklus kampus ≈ Nov–Feb (estimasi)", next:"2027-01-10", cert:"est",
+    links:[{t:"Situs resmi", u:"https://www.hultprize.org/"}],
+    note:"Cek apakah kampus punya on-campus program; format pitch + business plan."
+  },
+  {
+    id:"gsc", name:"Google Solution Challenge 2027", org:"Google · GDG on Campus", cats:["hack","data"], fit:4,
+    why:"Kompetisi produk berdampak (SDGs) — cocok untuk EquipTrack, RoadSense, atau SchoolOS.",
+    window:"Pendaftaran ≈ Jan–Mar (estimasi)", next:"2027-01-20", cert:"est",
+    links:[{t:"Situs resmi", u:"https://developers.google.com/community/gdsc-solution-challenge"}],
+    note:"Tim biasanya 2–4 orang; butuh demo + video. Siapkan cerita dampak dari data nyata."
+  },
+  {
+    id:"arkavidia", name:"Arkavidia 2027 · ITB", org:"Institut Teknologi Bandung", cats:["hack","cp","data"], fit:4,
+    why:"Rangkaian lomba IT besar dari ITB: hackathon, competitive programming, data.",
+    window:"Rangkaian ≈ Feb–Mar (estimasi)", next:"2027-02-01", cert:"est",
+    links:[{t:"Situs", u:"https://arkavidia.id/"}],
+    note:"Situs sempat error saat dicek — konfirmasi lewat IG @arkavidia."
+  },
+  {
+    id:"inc", name:"Indonesia National Contest (INC) 2027", org:"BINUS University", cats:["cp"], fit:3,
+    why:"Kompetisi competitive programming nasional — buat latihan algo & struktur data.",
+    window:"≈ Feb–Mar (estimasi)", next:"2027-02-10", cert:"est",
+    links:[{t:"Halaman INC", u:"https://binus.ac.id/inc"}],
+    note:"Format tim; siapkan latihan Codeforces/CP rutin."
+  },
+  {
+    id:"p2mw", name:"P2MW 2027", org:"Belmawa · Kemdiktisaintek", cats:["dana"], fit:5,
+    why:"EquipTrack sudah punya pilot nyata (627 aset, 16 lokasi) — bahan proposal + rencana bisnis kuat; dapat pendanaan + pendampingan.",
+    window:"Pengajuan proposal ≈ Feb–Apr (estimasi)", next:"2027-02-15", cert:"est",
+    links:[{t:"Portal P2MW", u:"https://p2mw.kemdiktisaintek.go.id/"},{t:"Simbelmawa", u:"https://simbelmawa.kemdiktisaintek.go.id/"}],
+    note:"Cek panduan & syarat di kampus (umumnya tim + dosen pendamping)."
+  },
+  {
+    id:"techno", name:"Technocorner 2027 · UGM", org:"Universitas Gadjah Mada", cats:["hack","cp"], fit:3,
+    why:"Lomba IT tahunan UGM: hackathon & competitive programming — latihan tim + portfolio.",
+    window:"≈ Feb–Mar (estimasi)", next:"2027-02-20", cert:"est",
+    links:[{t:"Situs", u:"https://technocorner.id/"}],
+    note:"Cek kategori & timeline di situs/IG resmi."
+  },
+  {
+    id:"pkm", name:"PKM 2027 (PKM-K / PKM-PI)", org:"Belmawa · Kemdiktisaintek", cats:["dana"], fit:4,
+    why:"PKM-K untuk EquipTrack; PKM-PI untuk riset penerapan scan/QR di operasional aset.",
+    window:"Proposal ≈ Mar–Apr (estimasi)", next:"2027-03-01", cert:"est",
+    links:[{t:"Halaman PKM", u:"https://simbelmawa.kemdiktisaintek.go.id/pkm"}],
+    note:"Siapkan proposal + RAB; biasanya lewat SIMBELMAWA kampus."
+  },
+  {
+    id:"wmm", name:"Wirausaha Muda Mandiri 2027", org:"Bank Mandiri", cats:["bisnis"], fit:4,
+    why:"Program wirausaha mahasiswa; cerita traksi EquipTrack + dampak ke SME cocok.",
+    window:"Pendaftaran ≈ Mar–Jun (estimasi)", next:"2027-03-15", cert:"est",
+    links:[{t:"Situs", u:"https://wirausahamudamandiri.id/"}],
+    note:"Biasanya bertahap (proposal → wawancara → final)."
+  },
+  {
+    id:"gemastik", name:"GEMASTIK 20 · 2027", org:"Pusat Prestasi Nasional · Kemdiktisaintek", cats:["hack","cp","data","sec","uiux"], fit:5,
+    why:"Lomba IT paling lengkap: Pengembangan Aplikasi, Pemrograman (CP), Data Mining, Keamanan Siber, Desain UI/UX, Jaringan & Sistem Tertanam.",
+    window:"Pendaftaran ≈ Mei–Jul · final ≈ Okt–Nov (estimasi)", next:"2027-05-15", cert:"est",
+    links:[{t:"Situs resmi", u:"https://gemastik.kemdiktisaintek.go.id/"}],
+    note:"Edisi 2026 = GEMASTIK 19. Cek divisi & kuota kampus; tim diusulkan lewat kampus."
+  },
+  {
+    id:"compfest", name:"COMPFEST 19 · 2027", org:"Universitas Indonesia", cats:["hack","cp","data","uiux"], fit:5,
+    why:"Rangkaian besar UI: software dev, competitive programming, data, UX, hackathon. COMPFEST 18 (2026) 8–9 Sep.",
+    window:"Rangkaian ≈ Mei–Sep (estimasi)", next:"2027-05-20", cert:"est",
+    links:[{t:"Situs resmi", u:"https://compfest.id/"}],
+    note:"Pantau IG @compfest; banyak kategori — pilih yang paling cocok."
+  },
+  {
+    id:"satria", name:"Satria Data 2027", org:"Pusat Prestasi Nasional · Kemdiktisaintek", cats:["data"], fit:3,
+    why:"Kompetisi statistika & data science — bagus kalau mau serius di data/AI.",
+    window:"≈ Jun–Okt (estimasi)", next:"2027-06-15", cert:"est",
+    links:[{t:"Situs", u:"https://satriadata.kemdiktisaintek.go.id/"}],
+    note:"Situs sedang 502 saat dicek — cek ulang / IG resmi BPTI."
+  },
+  {
+    id:"findit", name:"FIND IT! 2027 · UMN", org:" Universitas Multimedia Nusantara", cats:["hack","uiux","data"], fit:4,
+    why:"Event IT tahunan UMN (Future Innovation and Discovery in IT) — hackathon, UI/UX, dan kategori teknologi lain.",
+    window:"≈ Agu–Okt (estimasi)", next:"2027-08-01", cert:"est",
+    links:[{t:"Situs", u:"https://www.find-it.id/"}],
+    note:"Situs menampilkan edisi 2026; tunggu pengumuman 2027."
+  },
+  {
+    id:"garudahacks", name:"Garuda Hacks 2027", org:"Garuda Hacks (komunitas)", cats:["hack"], fit:4,
+    why:"Hackathon internasional di Indonesia — bagus untuk portfolio & jaringan.",
+    window:"≈ Agustus (estimasi)", next:"2027-08-10", cert:"est",
+    links:[{t:"Situs", u:"https://garudahacks.com/"}],
+    note:"Biasanya 36–48 jam, tim 3–4 orang; siapkan pitch + demo."
+  },
+  {
+    id:"cyberjawara", name:"Cyber Jawara 2027", org:"CSIRT.id · IDNSA", cats:["sec"], fit:3,
+    why:"CTF keamanan siber nasional — jalur kalau kamu mau masuk security/CTF.",
+    window:"≈ Sep–Nov (estimasi)", next:"2027-09-15", cert:"est",
+    links:[{t:"Situs", u:"https://cyberjawara.id/"}],
+    note:"Situs masih menampilkan edisi 2025 saat dicek; cek IG untuk 2027."
+  },
+  {
+    id:"imagine", name:"Imagine Cup 2027", org:"Microsoft", cats:["hack","data"], fit:3,
+    why:"Kompetisi startup teknologi global; butuh tim + kedalaman teknologi (AI/cloud).",
+    window:"Siklus ≈ Okt–Jan (estimasi)", next:"2027-10-01", cert:"est",
+    links:[{t:"Situs resmi", u:"https://imaginecup.microsoft.com/"}],
+    note:"Fokus AI innovation; butuh proposal + video + tim."
+  },
+  {
+    id:"itfest", name:"IT Fest 2027 · UB", org:"Universitas Brawijaya", cats:["hack","uiux","data"], fit:4,
+    why:"Event IT tahunan UB: lomba software/hackathon, UI/UX, dan data.",
+    window:"≈ Okt–Nov (estimasi)", next:"2027-10-15", cert:"est",
+    links:[{t:"Situs", u:"https://itfest.ub.ac.id/"}],
+    note:"Situs memakai proteksi Cloudflare saat dicek — buka lewat browser."
+  },
+  {
+    id:"ief", name:"IEF 2027 · Pusbisnas", org:"Pusat Bisnis Nasional", cats:["bisnis"], fit:4,
+    why:"Kamu sudah submit IEF 2026 (18 Des 2026). Tahun depan tinggal siapkan versi ber-update + traksi baru.",
+    window:"≈ Nov–Des (estimasi)", next:"2027-11-01", cert:"est",
+    links:[{t:"Instagram @pusbisnas", u:"https://www.instagram.com/pusbisnas/"}],
+    note:"✓ IEF 2026 sudah dikumpulkan. Follow event Pusbisnas lainnya."
+  },
+  {
+    id:"icpc", name:"ICPC Asia Jakarta Regional 2027", org:"ICPC Foundation · tuan rumah lokal", cats:["cp"], fit:3,
+    why:"Kompetisi competitive programming paling bergengsi untuk mahasiswa; tim 3 orang + dosen pembimbing.",
+    window:"≈ Nov–Des (estimasi)", next:"2027-11-10", cert:"est",
+    links:[{t:"ICPC", u:"https://icpc.global/"}],
+    note:"Butuh kualifikasi/registrasi lewat kampus; latihan algorithm rutin."
+  }
+];
+
+const CATS = {
+  all:{label:"Semua"}, hack:{label:"Hackathon & Software"}, cp:{label:"Competitive Programming"},
+  data:{label:"Data & AI"}, sec:{label:"Cybersecurity"}, uiux:{label:"UI/UX"},
+  dana:{label:"Pendanaan"}, bisnis:{label:"Bisnis & BMC"}
+};
+const TAGCLS = {hack:"blue", cp:"violet", data:"teal", sec:"red", uiux:"pink", dana:"teal", bisnis:"gold"};
 const LSKEY = "lombaTracker.v1";
 let state = load();
 let filter = "all", query = "", sortBy = "next";
